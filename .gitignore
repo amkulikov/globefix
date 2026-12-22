@@ -1,0 +1,7 @@
+_reference/
+.build/
+.swiftpm/
+.idea/
+*.dSYM/
+.DS_Store
+/globefix
